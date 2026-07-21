@@ -30,7 +30,7 @@ const LandingPage = () => {
             TAKE FREE AI GROWTH QUIZ
           </button>
           <Link to="/checkout" className="btn-secondary" style={{ padding: '1rem 2rem', fontSize: '1.05rem' }}>
-            EXPLORE THE ACADEMY ($19.99 AUD)
+            START 3-DAY FREE TRIAL ($19.99 AUD/mo)
           </Link>
         </div>
 
@@ -111,11 +111,11 @@ const LandingPage = () => {
             <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>50+ copyable prompts for posts, hooks, lead gen, and sales outreach.</p>
           </div>
 
-          <div className="glass-panel" style={{ padding: '1.5rem' }}>
-            <span style={{ background: 'rgba(129,140,248,0.15)', color: 'var(--accent-purple)', padding: '0.2rem 0.6rem', borderRadius: '6px', fontSize: '0.75rem', fontWeight: 'bold' }}>COMPLETE PLATFORM</span>
-            <h3 style={{ color: 'white', marginTop: '0.5rem' }}>Full AI Growth Academy</h3>
-            <div style={{ fontSize: '1.8rem', fontWeight: 'bold', color: 'var(--accent-gold)', margin: '0.5rem 0' }}>$19.99 <span style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>AUD</span></div>
-            <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>15 Modules, Growth Copilot, AI Toolbox, 30-Day Challenge & Marketplace access.</p>
+          <div className="glass-panel" style={{ padding: '1.5rem', border: '1px solid var(--accent-cyan)' }}>
+            <span style={{ background: 'rgba(56,189,248,0.2)', color: 'var(--accent-cyan)', padding: '0.2rem 0.6rem', borderRadius: '6px', fontSize: '0.75rem', fontWeight: 'bold' }}>3-DAY FREE TRIAL</span>
+            <h3 style={{ color: 'white', marginTop: '0.5rem' }}>Full AI Growth Platform</h3>
+            <div style={{ fontSize: '1.8rem', fontWeight: 'bold', color: 'var(--accent-gold)', margin: '0.5rem 0' }}>$19.99 <span style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>AUD / month</span></div>
+            <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>$0 today. 3 days free access to all 15 Modules, Growth Copilot, AI Toolbox & 30-Day Challenge.</p>
           </div>
         </div>
       </section>

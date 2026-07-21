@@ -39,8 +39,8 @@ const Navbar = () => {
         <Link to="/platform" className="btn-secondary" style={{ padding: '0.5rem 1.1rem', fontSize: '0.9rem' }}>
           Growth Hub
         </Link>
-        <Link to="/checkout" className="btn-primary" style={{ padding: '0.5rem 1.1rem', fontSize: '0.9rem' }}>
-          Enroll ($19.99 AUD)
+        <Link to="/checkout" className="btn-primary" style={{ padding: '0.5rem 1.1rem', fontSize: '0.88rem' }}>
+          3-Day Free Trial ($19.99 AUD/mo)
         </Link>
       </div>
     </nav>

@@ -46,17 +46,21 @@ const CheckoutForm = () => {
       {error && <div style={{ color: '#ff4d4f', marginBottom: '1rem', fontSize: '0.9rem' }}>{error}</div>}
 
       <button type="submit" disabled={!stripe || loading} className="btn-primary" style={{ width: '100%', display: 'flex', gap: '0.5rem' }}>
-        {loading ? 'Activating Growth Platform...' : (
+        {loading ? 'Activating 3-Day Free Trial...' : (
           <>
             <Lock size={18} />
-            PAY $19.99 AUD
+            START 3-DAY FREE TRIAL ($0 TODAY)
           </>
         )}
       </button>
       
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', marginTop: '1.5rem', color: 'var(--text-secondary)', fontSize: '0.85rem' }}>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', marginTop: '1.2rem', color: 'var(--accent-gold)', fontSize: '0.85rem', fontWeight: 'bold' }}>
+        $0.00 charged today. $19.99 AUD/month after 3-day trial. Cancel anytime.
+      </div>
+      
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', marginTop: '0.6rem', color: 'var(--text-secondary)', fontSize: '0.8rem' }}>
         <ShieldCheck size={16} color="var(--accent-cyan)" />
-        256-Bit Encrypted Secure Stripe Payment
+        256-Bit Encrypted Secure Stripe Subscription Payment
       </div>
     </form>
   );
@@ -68,9 +72,9 @@ const CheckoutPage = () => {
       <div className="glass-panel animate-fade-in" style={{ width: '100%', maxWidth: '520px', padding: '3rem' }}>
         <div style={{ textAlign: 'center', marginBottom: '1.5rem' }}>
           <Zap size={40} color="var(--accent-cyan)" style={{ marginBottom: '0.5rem' }} />
-          <h2 className="text-gradient-blue" style={{ fontSize: '2.4rem' }}>ACTIVATE PLATFORM ACCESS</h2>
+          <h2 className="text-gradient-blue" style={{ fontSize: '2.4rem' }}>ACTIVATE 3-DAY FREE TRIAL</h2>
           <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem' }}>
-            One-time payment of $19.99 AUD for lifetime access to LinkedIn + AI = Growth Platform.
+            Full unlimited access to LinkedIn + AI = Growth Platform. Pay $0.00 today, then $19.99 AUD/month. Cancel anytime.
           </p>
         </div>
 
