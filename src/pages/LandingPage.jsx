@@ -34,8 +34,23 @@ const LandingPage = () => {
           </Link>
         </div>
 
+        {/* Featured Video Embed */}
+        <div style={{ marginTop: '3.5rem', width: '100%', maxWidth: '1000px', aspectRatio: '16/9', borderRadius: '24px', overflow: 'hidden', boxShadow: '0 20px 60px rgba(10,102,194,0.5)', border: '1px solid var(--glass-border)' }}>
+          <iframe 
+            width="100%" 
+            height="100%" 
+            src="https://www.youtube.com/embed/EnOtPZXUqJI?autoplay=0&rel=0" 
+            title="LinkedIn + AI = Growth Masterclass Video" 
+            frameBorder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+            style={{ display: 'block' }}
+          ></iframe>
+        </div>
+
         {/* Hero Visual Banner 1 */}
-        <div style={{ marginTop: '4rem', width: '100%', maxWidth: '1000px', borderRadius: '24px', overflow: 'hidden', boxShadow: '0 20px 60px rgba(10,102,194,0.5)', border: '1px solid var(--glass-border)' }}>
+        <div style={{ marginTop: '2.5rem', width: '100%', maxWidth: '1000px', borderRadius: '24px', overflow: 'hidden', boxShadow: '0 20px 60px rgba(10,102,194,0.5)', border: '1px solid var(--glass-border)' }}>
           <img src="/linkedin_career_hack.jpg" alt="LinkedIn + AI Success: Ultimate Career Hack" style={{ width: '100%', display: 'block' }} />
         </div>
       </section>
